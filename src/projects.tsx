@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './Projects.css'
+import './projects.css'
 
 function Projects() {
   const [projects, setProjects] = useState([
