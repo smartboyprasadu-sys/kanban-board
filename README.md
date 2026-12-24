@@ -1,3 +1,37 @@
+# 🚀 Kanban Board
+
+A modern and responsive Kanban task management application built with **React, TypeScript, and Tailwind CSS**, featuring drag-and-drop functionality for seamless task organization.
+
+🌐 **Live Demo:** [Open Kanban Board](https://kanban-board-s88x.onrender.com)
+
+## ✨ Features
+- Create and manage tasks.
+- Drag and drop tasks between columns.
+- Organize tasks by workflow status.
+- Responsive user interface.
+- Modern and user-friendly design.
+
+## 🛠️ Tech Stack
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- dnd-kit
+
+## 💻 Run Locally
+
+```bash
+git clone https://github.com/smartboyprasadu-sys/kanban-board.git
+cd kanban-board
+npm install
+npm run dev
+```
+
+## 🌐 Live Deployment
+
+Deployed using Render.
+
+(https://kanban-board-s88x.onrender.com)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
