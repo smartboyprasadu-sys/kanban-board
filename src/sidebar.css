@@ -1,3 +1,4 @@
+
 .sidebar {
   position: fixed;
   top: 0;
@@ -6,9 +7,16 @@
   height: 100vh;
   padding: 30px 20px;
   box-sizing: border-box;
-  background: rgba(15, 22, 20, 0.95);
+
+  /* Premium Glass Effect */
+  background: rgba(20, 25, 25, 0.55);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
   color: #F4F6F3;
-  border-right: 1px solid #344039;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 10px 0 35px rgba(0, 0, 0, 0.25);
+
   display: flex;
   flex-direction: column;
   z-index: 999;
@@ -23,7 +31,7 @@
 }
 
 .sidebar-logo span {
-  color: #B7FF35;
+  color: var(--theme-color, #B7FF35);
 }
 
 .sidebar-label {
@@ -47,18 +55,22 @@
   box-sizing: border-box;
   padding: 15px;
   border-radius: 12px;
+
   color: #D5DAD6;
   font-size: 16px;
   font-weight: 600;
+
   cursor: pointer;
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
 .sidebar-item:hover,
 .sidebar-item.active {
-  background: #263222;
-  color: #B7FF35;
-  box-shadow: 0 0 15px #B7FF3530;
+  background: rgba(183, 255, 53, 0.12);
+  color: var(--theme-color, #B7FF35);
+  border: 1px solid rgba(183, 255, 53, 0.25);
+  box-shadow: 0 0 20px rgba(183, 255, 53, 0.12);
+  transform: translateX(5px);
 }
 
 .sidebar-bottom {
@@ -66,4 +78,55 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+    padding: 20px 12px;
+  }
+
+  .sidebar-logo {
+    font-size: 24px;
+  }
+
+  .sidebar-item {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .sidebar-logo {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .sidebar-item {
+    width: auto;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
 }

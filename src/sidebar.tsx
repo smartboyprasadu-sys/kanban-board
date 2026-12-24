@@ -1,11 +1,13 @@
+
 import './sidebar.css'
 
 type Props = {
   active: string
   onNavigate: (page: string) => void
+  onLogout: () => void
 }
 
-function Sidebar({ active, onNavigate }: Props) {
+function Sidebar({ active, onNavigate, onLogout }: Props) {
   const menu = [
     { name: 'My Workspace', icon: '🏠' },
     { name: 'My Projects', icon: '📁' },
@@ -46,10 +48,7 @@ function Sidebar({ active, onNavigate }: Props) {
           <span>Settings</span>
         </div>
 
-        <div
-          className="sidebar-item"
-          onClick={() => alert('Logout requires login setup.')}
-        >
+        <div className="sidebar-item" onClick={onLogout}>
           <span>🚪</span>
           <span>Logout</span>
         </div>
